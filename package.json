@@ -1,0 +1,24 @@
+{
+  "name": "pomodoro-timer-simple",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o dist/output.css",
+    "watch": "tailwindcss -i src/input.css -o dist/output.css --watch"
+  },
+  //  src/input.cssファイルをtailwindcssプログラムが読み込んでdist/output.cssに必要なCSSだけどアウトプット（書き出し）
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+  // /tailwindのどれをインストールするのか？を。node_moudlesフォルダにインストールされる/
+  // /node_moudleはnode.jsがライブラリを探しに行く場所（ルールで決まっている）/  
+// npm install
+// ターミナルで実行する
+// dependencies に書かれたライブラリを
+// node_modules にインストールする
+// ・@tailwindcss/cli
+// → Tailwindを実行してCSSを生成（ビルド）するツール
+// ・tailwindcss
+// → Tailwind本体
+}

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* ブランドカラー「トマト」を独自トークンとして登録 */
+@theme {
+  --color-tomato-50: #fef3f0;
+  --color-tomato-100: #fbdfd6;
+  --color-tomato-400: #f2745a;
+  --color-tomato-500: #eb5a3c;
+  --color-tomato-600: #d94526;
+  --color-tomato-700: #b8371c;
+}
